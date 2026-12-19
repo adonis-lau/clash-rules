@@ -39,3 +39,6 @@ payload:
   - '+.ghproxy.net'
   - '+.cnb.cool'
   - '+.fast1.fly'
+  - '+.monlor.com'
+  - '+.dockerproxy.net'
+  - '+.xi-xu.me'
