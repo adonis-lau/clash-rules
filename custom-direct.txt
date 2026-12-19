@@ -2,6 +2,7 @@ payload:
   - 'clash.razord.top'
   - 'yacd.haishan.me'
   - 'yacd.metacubex.one'
+  - '+.apache.cn.eu.org'
   - '+.shadowsocks.tech'
   - 'DOMAIN-SUFFIX,shadowsocks.tech'
   - '+.adonis-lau.bid'
@@ -37,3 +38,4 @@ payload:
   - '+.nip.io'
   - '+.ghproxy.net'
   - '+.cnb.cool'
+  - '+.fast1.fly'
