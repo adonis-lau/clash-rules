@@ -1,0 +1,138 @@
+# 各 Linux 发行版「官方源」直连规则
+# 用途：包管理器从官方源下载时走 DIRECT，避免消耗机场流量；
+#       国内镜像站（清华/中科大/阿里/腾讯/华为等）已由 geolocation-cn 自动直连，
+#       无需在此重复列出。
+# 注意：本文件只负责「不走代理」，不代表直连一定快；
+#       在大陆使用若直连慢，请自行更换为国内镜像源。
+# 格式：domain 类型 -> 每行一个域名通配（+.example.com 表示 example.com 及其子域）
+#
+# 收录范围：DistroWatch 页面点击排名（PHR）前 100 名发行版的官方源域名。
+#          采用父域通配而非枚举子域，以覆盖 mirror./packages./repo. 等变动。
+
+payload:
+  # ===== 第 1-10 名 =====
+  - '+.cachyos.org'           # 1. CachyOS (Arch 系)
+  - '+.linuxmint.com'         # 2. Mint（packages.linuxmint.com）
+  - '+.mxlinux.org'           # 3. MX Linux
+  - '+.mxrepo.com'            # 3. MX Linux 仓库
+  - '+.debian.org'            # 4. Debian
+  - '+.system76.com'          # 5. Pop!_OS（apt.pop-os.org 属该域）
+  - '+.pop-os.org'            # 5. Pop!_OS 仓库
+  - '+.fedoraproject.org'     # 6. Fedora
+  - '+.zorin.com'             # 7. Zorin OS
+  - '+.ubuntu.com'            # 8. Ubuntu
+  - '+.canonical.com'         # 8. Ubuntu 官方基础源
+  - '+.endeavouros.com'       # 9. EndeavourOS (Arch 系)
+  - '+.bazzite.gg'            # 10. Bazzite (Fedora 系)
+
+  # ===== 第 11-20 名 =====
+  - '+.manjaro.org'           # 11. Manjaro (Arch 系)
+  - '+.omarchy.org'           # 12. Omarchy (Arch 系)
+  - '+.anduinos.com'          # 13. AnduinOS (Ubuntu 系)
+  - '+.pika-os.com'           # 14. PikaOS (Debian 系)
+  - '+.archlinux.org'         # 15. Arch Linux
+  - '+.pkgbuild.com'          # 15. Arch 镜像入口（geo.mirror.pkgbuild.com）
+  - '+.opensuse.org'          # 16. openSUSE
+  - '+.suse.com'              # 16. SUSE 官方源
+  - '+.biglinux.com.br'       # 17. BigLinux (Arch 系)
+  - '+.nobaraproject.org'     # 18. Nobara (Fedora 系)
+  - '+.antixlinux.com'        # 19. antiX (Debian 系)
+  - '+.nixos.org'             # 20. NixOS
+
+  # ===== 第 21-30 名 =====
+  - '+.artixlinux.org'        # 21. Artix (Arch 系)
+  - '+.voidlinux.org'         # 22. Void Linux
+  - '+.q4os.org'              # 23. Q4OS (Debian 系)
+  - '+.elementary.io'         # 24. elementary OS
+  - '+.pearos.pro'            # 25. pearOS（DNS 无 A 记录，保留备用，不影响加载）
+  - '+.freebsd.org'           # 26. FreeBSD
+  - '+.minios.org'            # 27. MiniOS
+  - '+.tuxedocomputers.com'   # 28. TUXEDO OS
+  - '+.pclinuxos.com'         # 29. PCLinuxOS
+  - '+.alpinelinux.org'       # 30. Alpine Linux
+
+  # ===== 第 31-40 名 =====
+  - '+.mageia.org'            # 31. Mageia
+  - '+.garudalinux.org'       # 32. Garuda (Arch 系)
+  - '+.neon.kde.org'          # 33. KDE neon (Ubuntu 系)
+  - '+.kde.org'               # 33. KDE / KDE Linux (46) 官方源
+  - '+.aerynos.org'           # 34. aerynOS
+  - '+.zimaspace.com'         # 35. ZimaOS
+  # 36. ChromeOS：其更新源在 google.com 域下，绝不能直连（会导致 Google 全线直连失败），
+  #     故不收录，ChromeOS 更新继续走代理。
+  - '+.puppylinux.com'        # 37. Puppy Linux
+  - '+.kali.org'              # 38. Kali Linux (Debian 系)
+  - '+.linuxliteos.com'       # 39. Linux Lite (Ubuntu 系)
+
+  # ===== 第 41-50 名 =====
+  - '+.fydeos.io'             # 40. FydeOS
+  - '+.sparkylinux.org'       # 41. SparkyLinux (Debian 系)
+  - '+.tails.net'             # 42. Tails (Debian 系)
+  - '+.bluestarlinux.org'     # 43. Bluestar Linux (Arch 系)
+  - '+.kubuntu.org'           # 44. Kubuntu (Ubuntu 系)
+  - '+.devuan.org'            # 47. Devuan (Debian 系)
+  - '+.almalinux.org'         # 48. AlmaLinux (RHEL 系)
+  - '+.parrotsec.org'         # 50. Parrot OS (Debian 系)
+  - '+.getsol.us'             # 51. Solus
+
+  # ===== 第 51-60 名 =====
+  - '+.gnome.org'             # 52. GNOME OS
+  - '+.voyagerlive.org'       # 53. Voyager (Ubuntu 系)
+  - '+.kaosx.us'              # 54. KaOS
+  - '+.centos.org'            # 57. CentOS (RHEL 系)
+  - '+.gentoo.org'            # 58. Gentoo
+  - '+.lubuntu.me'            # 59. Lubuntu (Ubuntu 系)
+  - '+.deepin.org'            # 60. deepin (Debian 系)
+
+  # ===== 第 61-70 名 =====
+  - '+.easyos.org'            # 61. EasyOS
+  - '+.peppermintos.com'      # 62. Peppermint OS (Debian 系)
+  - '+.mocaccino.org'         # 63. MocaccinoOS (Gentoo 系)
+  - '+.rakuos.org'            # 64. RakuOS
+  - '+.ultramarine-linux.org' # 65. Ultramarine (Fedora 系)
+  - '+.rockylinux.org'        # 66. Rocky Linux (RHEL 系)
+  - '+.slackware.com'         # 67. Slackware
+  - '+.archbang.org'          # 69. ArchBang (Arch 系)
+  - '+.redhat.com'            # 70. Red Hat / RHEL
+
+  # ===== 第 71-80 名 =====
+  - '+.xubuntu.org'           # 71. Xubuntu (Ubuntu 系)
+  - '+.funos.org'             # 72. FunOS (Ubuntu 系)
+  - '+.ghostbsd.org'          # 73. GhostBSD (FreeBSD 系)
+  - '+.nebios.org'            # 74. NebiOS
+  - '+.tinycorelinux.net'     # 75. Tiny Core Linux
+  - '+.steampowered.com'      # 76. SteamOS（官方仓库亦在 store.steampowered.com）
+  - '+.dragonos.org'          # 77. DragonOS
+  - '+.ultimateedition.info'  # 78. Ultimate Edition
+  - '+.avlinux.com'           # 79. AV Linux (Debian 系)
+
+  # ===== 第 81-90 名 =====
+  - '+.lilidog.org'           # 81. Lilidog (Arch 系)
+  - '+.synex.io'              # 82. Synex
+  - '+.commodoreos.com'       # 83. Commodore OS
+  - '+.idealos.org'           # 85. iDeal OS
+  - '+.talos.dev'             # 86. Talos Linux
+  - '+.tromjaro.com'          # 87. TROMjaro (Arch 系)
+  - '+.ublue.it'              # 88. Aurora (Fedora 系，ublue)
+  - '+.vanillaos.org'         # 89. Vanilla OS
+
+  # ===== 第 91-100 名 =====
+  - '+.openmandriva.org'      # 92. OpenMandriva
+  - '+.soploslinux.com'       # 93. Soplos Linux (Debian 系)
+  - '+.reactos.org'           # 95. ReactOS
+  - '+.archcraft.io'          # 97. Archcraft (Arch 系)
+  - '+.smartos.org'           # 98. SmartOS
+  - '+.openkylin.top'         # 99. openKylin (Debian 系)
+  - '+.blendos.co'            # 100. blendOS (Arch 系)
+
+  # ===== 通用开源镜像 / 源码分发 =====
+  - '+.kernel.org'            # 内核源码
+  - '+.gnu.org'               # GNU 源码
+  - '+.sourceforge.net'       # 多个发行版/工具的分发源
+  - '+.python.org'            # Python 官方源
+  - '+.golang.org'            # Go 官方源
+  - '+.rust-lang.org'         # Rust 官方源
+  - '+.nodejs.org'            # Node.js 官方源
+  - '+.npmjs.com'             # npm registry
+  - '+.crates.io'             # Rust crates
+  - '+.pypi.org'              # PyPI
