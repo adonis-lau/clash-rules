@@ -1,4 +1,4 @@
-prepend:
+payload:
   - 'DOMAIN,ic.adobe.io,REJECT'
   - 'DOMAIN-REGEX,^[a-z\d]{10}\.adobe\.io$,REJECT'
   - 'DOMAIN-SUFFIX,adobestats.io,REJECT'
