@@ -2,6 +2,7 @@ payload:
   - 'clash.razord.top'
   - 'yacd.haishan.me'
   - 'yacd.metacubex.one'
+  # mine start
   - '+.adonis.eu.org'
   - '+.adonis-lau.bid'
   - '+.apache.cn.eu.org'
@@ -10,6 +11,7 @@ payload:
   - '+.lau.cn.eu.org'
   - '+.server.cn.eu.org'
   - '+.shadowsocks.tech'
+  # mine end
   - '+.mvn.cdp.market'
   - '+.tailscale.com'
   - '+.1password.com'
@@ -18,12 +20,18 @@ payload:
   - '+.aliyun.com'
   - '+.muyuan.do'
   - '+.gyapi.zxiaoruan.cn'
+  # bilibili start
   - '+.bilibili.com'
   - '+.bilivideo.cn'
   - '+.bilivideo.com'
   - '+.mcdn.bilivideo.cn'
   - '+.mcdn.bilivideo.com'
   - '+.biliapi.net'
+  - '+.hdslb.com'
+  - '+.biliapi.com'
+  - '+.biliapi.net'      # 已有
+  - '+.b23.tv'           # bilibili 短链
+  # bilibili end
   - '+.nip.io'
   - '+.ghproxy.net'
   - '+.cnb.cool'
@@ -31,9 +39,13 @@ payload:
   - '+.monlor.com'
   - '+.dockerproxy.net'
   - '+.xi-xu.me'
+  - 'cc-cdn.adobe.com'
+  - 'ccmdls.adobe.com'
+  # sinoeyes start
   - '+.sinoeyes.com'
   - '+.pharmeyes.local'
   - '+.qys.local'
   - '+.paas'
   - '+.dev2'
+  # sinoeyes end
   - '+.paas.com'
