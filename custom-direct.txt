@@ -24,13 +24,10 @@ payload:
   - '+.bilibili.com'
   - '+.bilivideo.cn'
   - '+.bilivideo.com'
-  - '+.mcdn.bilivideo.cn'
-  - '+.mcdn.bilivideo.com'
   - '+.biliapi.net'
-  - '+.hdslb.com'
   - '+.biliapi.com'
-  - '+.biliapi.net'      # 已有
-  - '+.b23.tv'           # bilibili 短链
+  - '+.hdslb.com'
+  - '+.b23.tv'
   # bilibili end
   - '+.nip.io'
   - '+.ghproxy.net'
