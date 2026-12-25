@@ -38,6 +38,7 @@ payload:
   - '+.xi-xu.me'
   - 'cc-cdn.adobe.com'
   - 'ccmdls.adobe.com'
+  - '+.hoppscotch.io'
   # sinoeyes start
   - '+.sinoeyes.com'
   - '+.pharmeyes.local'
